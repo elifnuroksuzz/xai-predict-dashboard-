@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Açıklamalı Tahmin Paneli</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>Açıklamalı Tahmin Paneli</h1>
+    <p class="sub">Meme kanseri verisinde lojistik regresyon. Kaydırıcıları değiştir, tahmini ve her özelliğin katkısını anlık gör.</p>
+    <section class="grid">
+      <form id="inputs"></form>
+      <div>
+        <div id="result" class="card"></div>
+        <div class="card">
+          <h2>Özellik katkıları (log-odds)</h2>
+          <div id="bars"></div>
+          <p class="note">Yeşil çubuk iyi huylu, kırmızı çubuk kötü huylu yönüne iter. Taban değer ile katkıların toplamı modelin log-odds değerine tam eşittir.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
