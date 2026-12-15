@@ -9,7 +9,7 @@ async function init() {
   features = await (await fetch("/api/features")).json();
   form.innerHTML = features.map((f, i) => {
     const step = (f.max - f.min) / 200;
-    return `<label>${f.name} <span id="v${i}">${fmt(f.mean)}</span>
+    return `<label><div class="lbl">${f.name}<span id="v${i}">${fmt(f.mean)}</span></div>
       <input type="range" id="f${i}" min="${f.min}" max="${f.max}" step="${step}" value="${f.mean}">
     </label>`;
   }).join("");

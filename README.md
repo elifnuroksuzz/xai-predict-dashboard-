@@ -4,6 +4,8 @@ Bir modelin tahminini ve o tahmini hangi özelliklerin ne kadar ittiğini aynı 
 
 Kaydırıcılarla bir hastanın değerlerini değiştirirsin; panel iyi huylu olma olasılığını ve her özelliğin log-odds'a katkısını anında günceller.
 
+![Açıklamalı Tahmin Paneli ekran görüntüsü](docs/screenshot.png)
+
 ## Nasıl çalışıyor
 
 - Model, meme kanseri veri setinin 6 özelliği üzerinde eğitilmiş bir lojistik regresyon.
